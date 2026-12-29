@@ -3,7 +3,7 @@ const router = express.Router();
 
 router.get('/', (req, res) => {
   res.status(200).json({
-    mensaje: "¡Api actualizada y mejorada!",
+    mensaje: "Hola Mundo",
   });
 });
 
